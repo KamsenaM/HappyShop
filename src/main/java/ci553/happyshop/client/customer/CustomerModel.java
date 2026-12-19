@@ -23,6 +23,7 @@ public class CustomerModel {
 
     private Product searchResult =null; // product found from search
     private Trolley trolley =  new Trolley(); // holds the products currently in the customer's trolley
+    private RemoveProductNotifier removeNotifier; // this will show the shortage message window
 
     // Data passed to CustomerView for UI updates (including search, trolley and receipt page)
     private String searchResultImageName = "imageHolder.jpg";
