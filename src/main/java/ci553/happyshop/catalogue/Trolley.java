@@ -1,6 +1,7 @@
 package ci553.happyshop.catalogue;
 
 import java.util.ArrayList;
+import java.util.Collections;
 
 public class Trolley {
 
@@ -71,12 +72,18 @@ public class Trolley {
         products.add(product); // product is appended to the end of the trolley
     }
 
+    public void removeProductById(String productId){
+        products.removeIf(p -> p.getProductId().equals(productId));
+    }
 
     public ArrayList<Product> getProducts() {
+        Collections.sort(products);
         return products;
     }
 
     public void clear() {
         products.clear();
     }
+
+
 }
